@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mostafamohamedhanafy.github.io/sitemap.xml
